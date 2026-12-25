@@ -3,7 +3,8 @@ const fs = require('fs');
 const path = require('path');
 
 // Supabase connection details
-const connectionString = 'postgresql://postgres.avhtlfuzuyceyjkihqcv:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF2aHRsZnV6dXljZXlqa2locWN2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MTI2MjQ3MSwiZXhwIjoyMDg2ODM4NDcxfQ.DXBBbzQPbusSLKwqwgg0YfMkRKSWJnTnIIZo4gmZ3kQ@aws-0-us-east-1.pooler.supabase.com:6543/postgres';
+const connectionString = process.env.DATABASE_URL;
+if (!connectionString) throw new Error('Set DATABASE_URL first');
 
 async function runMigration() {
   const client = new Client({

@@ -1,7 +1,8 @@
 const https = require('https');
 
 const SUPABASE_URL = 'https://avhtlfuzuyceyjkihqcv.supabase.co';
-const SERVICE_ROLE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF2aHRsZnV6dXljZXlqa2locWN2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MTI2MjQ3MSwiZXhwIjoyMDg2ODM4NDcxfQ.DXBBbzQPbusSLKwqwgg0YfMkRKSWJnTnIIZo4gmZ3kQ';
+const SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_KEY;
+if (!SERVICE_ROLE_KEY) throw new Error('Set SUPABASE_SERVICE_KEY first');
 
 // SQL statements to execute
 const createWeeklyTasksTable = `

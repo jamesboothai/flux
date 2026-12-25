@@ -58,7 +58,7 @@ COMMENT ON COLUMN weekly_tasks.week_offset IS '0=current week, -1=last week, 1=n
 1. Go to: https://vercel.com/personal-67194c15/flux/settings/environment-variables
 2. Add or update these variables:
    - `SUPABASE_URL` = `https://avhtlfuzuyceyjkihqcv.supabase.co`
-   - `SUPABASE_SERVICE_KEY` = `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF2aHRsZnV6dXljZXlqa2locWN2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MTI2MjQ3MSwiZXhwIjoyMDg2ODM4NDcxfQ.DXBBbzQPbusSLKwqwgg0YfMkRKSWJnTnIIZo4gmZ3kQ`
+   - `SUPABASE_SERVICE_KEY` = `<your service role key, never written here>`
 3. Redeploy your site or wait for the next automatic deployment
 
 ### Step 5: Test It Out!
